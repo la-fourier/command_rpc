@@ -74,7 +74,7 @@ pub mod my_cli_backend {
    }
 }
 fn main() {
-   My_cli_mod::parse().delegate();
+   My_cli_backend::parse().delegate();
 }
 ```
 
@@ -123,4 +123,5 @@ To do so, you may write for longer collaboration a message to me (Mail: loos-joh
 + `v0.1.12`: first working version
 + `v0.1.13`, *new feature*: commands with nested subcommands are able to have own functionality and arguments
 + `v0.1.14`, *new feature*: easy version management by just adding version ranges for each command
+
 + `v0.1.15`, *feature extension*: diffrent functions with same name but disjoint version ranges coexist
